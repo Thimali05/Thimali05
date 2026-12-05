@@ -2,7 +2,7 @@
 <img src="assets/hero.svg" width="100%" alt="Thimali Perera — Computer Systems Engineering" />
 </div>
 
-<img src="assets/intro.svg" width="100%" alt="Embedded systems, robotics, digital design and signal processing. SLIIT undergraduate." />
+<!-- Add verified repository link here when available. <img src="assets/intro.svg" width="100%" alt="Embedded systems, robotics, digital design and signal processing. SLIIT undergraduate." /> -->
 
 I am a Computer Systems Engineering undergraduate exploring practical hardware–software integration, electronics and control systems.
 
