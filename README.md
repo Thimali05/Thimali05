@@ -1,7 +1,7 @@
 <div align="center">
 <img src="assets/hero.svg" width="100%" alt="Thimali Perera — Computer Systems Engineering" />
 </div>
-
+<img src="assets/toolkit.svg" width="100%" alt="Technical toolkit: programming, embedded systems, digital design, electronics, signals and control, engineering tools and computer systems." />
 Computer Systems Engineering undergraduate at SLIIT, exploring embedded systems, robotics and hardware–software integration.
 
 ## Featured engineering projects
