@@ -1,87 +1,74 @@
-<div align="center">
-<img src="assets/hero.svg" width="100%" alt="Thimali Perera — Computer Systems Engineering" />
-</div>
-<img src="assets/toolkit-v7.svg" width="100%" alt="Technical toolkit: programming, embedded systems, digital design, electronics, signals and control, engineering tools and computer systems." />
-Computer Systems Engineering undergraduate at SLIIT, exploring embedded systems, robotics and hardware–software integration.
+<p align="center"><img src="assets/hero-v8.svg" width="100%" alt="Thimali Perera — Computer Systems Engineering, SLIIT"></p>
+
+I build and explore embedded systems, robotics and digital electronics through practical engineering projects.
 
 ## Featured engineering projects
 
-## 01 · Autonomous Maze-Solving Micromouse Robot
+### Autonomous Maze-Solving Micromouse Robot
 
-<img src="assets/project-01.svg" width="100%" alt="Concept engineering illustration for project 01" />
+<img src="assets/project-1-v8.svg" width="100%" alt="Flood Fill · ESP32 · ToF · MPU6050">
 
-**ESP32 · Flood Fill · ToF · MPU6050**
+Three ToF sensors and encoder feedback support autonomous navigation.
 
-Autonomous maze exploration and path planning using Flood Fill. Integrated three ToF sensors, an IMU and quadrature encoders, with encoder-based control of N20 geared motors through a Mini L298N driver.
+---
 
-<!-- Add verified repository link here when available. -->
+### Self-Balancing Robot
 
-## 02 · Self-Balancing Robot
+<img src="assets/project-2-v8.svg" width="100%" alt="MPU6050 → PID → PWM → Motors">
 
-<img src="assets/project-02.svg" width="100%" alt="Concept engineering illustration for project 02" />
+Closed-loop tilt correction; inverted-pendulum modelling in MATLAB / Simulink.
 
-**ESP32 · PID · MATLAB / Simulink**
+---
 
-Two-wheeled robot using MPU6050 feedback, TB6612FNG and PWM motor control. Developed an inverted-pendulum model and simulated controller tuning and stability.
+### Digital Thermometer
 
-<!-- Add verified repository link here when available. -->
+<img src="assets/project-3-v8.svg" width="100%" alt="LM35 → ICL7107 → LED display">
 
-## 03 · Digital Thermometer
+Analog temperature measurement and fabricated single-layer PCB.
 
-<img src="assets/project-03.svg" width="100%" alt="Concept engineering illustration for project 03" />
+---
 
-**LM35 · ICL7107 · PCB fabrication**
+### Smart Traffic Junction Controller
 
-Designed and tested a temperature measurement circuit using Proteus and breadboard verification. Fabricated a single-layer PCB and investigated power and wiring noise.
+<img src="assets/project-4-v8.svg" width="100%" alt="AVR Assembly · Timers · Interrupts">
 
-<!-- Add verified repository link here when available. -->
+Timed traffic phases and pedestrian crossing control.
 
-## 04 · Smart Traffic Junction Controller
+---
 
-<img src="assets/project-04.svg" width="100%" alt="Concept engineering illustration for project 04" />
+### PRSG-Based Pattern Detector
 
-**AVR Assembly · Timers · Interrupts**
+<img src="assets/project-5-v8.svg" width="100%" alt="PRSG → PISO → Sequential logic">
 
-Traffic control with pedestrian crossing functionality.
+Pattern detection using shift registers and MOD-5 counters.
 
-<!-- Add verified repository link here when available. -->
+---
 
-## 05 · PRSG-Based Pattern Detector
+### Multiprocessor Architecture Simulator
 
-<img src="assets/project-05.svg" width="100%" alt="Concept engineering illustration for project 05" />
+<img src="assets/project-6-v8.svg" width="100%" alt="Python · Scheduling · Cache coherence">
 
-**PRSG · PISO · MOD-5**
+Simulation of parallel execution and shared-bus communication.
 
-Integrated sequential digital logic system using shift registers and counters.
+---
 
-<!-- Add verified repository link here when available. -->
+### Multi-Stage Analog Signal Conditioning
 
-## 06 · Parallel Computing & Multiprocessor Architecture Simulator
+<img src="assets/project-7-v8.svg" width="100%" alt="High-pass → BJT amplifier → Low-pass">
 
-<img src="assets/project-06.svg" width="100%" alt="Concept engineering illustration for project 06" />
+Filtering and amplification, simulated in LTspice and built in hardware.
 
-**Python · Architecture**
+---
 
-Co-developed a simulator for parallel execution, scheduling, bus communication and cache coherence.
+## Technologies
 
-<!-- Add verified repository link here when available. -->
+| Programming | Embedded | Engineering tools |
+| :--- | :--- | :--- |
+| <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/python/python-original.svg" width="19" height="19" alt=""> Python | <img src="https://cdn.simpleicons.org/espressif/B6A5E1" width="19" height="19" alt=""> ESP32 | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/matlab/matlab-original.svg" width="19" height="19" alt=""> MATLAB |
+| <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/cplusplus/cplusplus-original.svg" width="19" height="19" alt=""> C / C++ | <img src="https://cdn.simpleicons.org/stmicroelectronics/B6A5E1" width="19" height="19" alt=""> STM32 | <img src="https://cdn.simpleicons.org/kicad/B6A5E1" width="19" height="19" alt=""> KiCad |
+| <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/java/java-original.svg" width="19" height="19" alt=""> Java | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/arduino/arduino-original.svg" width="19" height="19" alt=""> Arduino | <img src="https://cdn.simpleicons.org/ltspice/B6A5E1" width="19" height="19" alt=""> LTspice |
+| Verilog HDL | AVR Assembly | Logisim |
 
-## 07 · Multi-Stage Analog Signal Conditioning Circuit
+Simulink · Proteus · GNU Octave · EasyEDA · Microchip Studio · Cisco Packet Tracer
 
-<img src="assets/project-07.svg" width="100%" alt="Concept engineering illustration for project 07" />
-
-**LTspice · BJT · Filters**
-
-Designed, simulated and physically implemented high-pass filtering, BJT amplification and low-pass filtering.
-
-<!-- Add verified repository link here when available. -->
-
-<img src="assets/toolkit-v7.svg" width="100%" alt="Selected technologies: Python, C, C++, Java, AVR Assembly, Verilog HDL, ESP32, STM32, Arduino, MATLAB, Simulink, GNU Octave, Proteus, LTspice, Logisim, KiCad, EasyEDA, Microchip Studio, Arduino IDE and Cisco Packet Tracer." />
-
-<div align="center">
-
-<img src="assets/footer.svg" width="100%" alt="Concept animation of a holographic hardware diagnostic workstation" />
-
-**From circuit theory to intelligent systems.**
-
-</div>
+<img src="assets/footer-v8.svg" width="100%" alt="From circuits to working systems">
