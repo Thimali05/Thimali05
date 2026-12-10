@@ -10,6 +10,8 @@ I build and explore embedded systems, robotics and digital electronics through p
 
 Three ToF sensors and encoder feedback support autonomous navigation.
 
+[![View Repository](https://img.shields.io/badge/View_Repository-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Thimali05/STM32-Micromouse)
+
 ---
 
 ### Self-Balancing Robot
