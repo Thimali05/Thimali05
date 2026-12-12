@@ -20,6 +20,7 @@ Three ToF sensors and encoder feedback support autonomous navigation.
 
 Closed-loop tilt correction; inverted-pendulum modelling in MATLAB / Simulink.
 
+[**View Project Repository →**](https://github.com/Thimali05/PID-Controlled-Self-Balancing-Robot)
 ---
 
 ### Digital Thermometer
