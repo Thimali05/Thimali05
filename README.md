@@ -29,6 +29,7 @@ Closed-loop tilt correction; inverted-pendulum modelling in MATLAB / Simulink.
 Analog temperature measurement and fabricated single-layer PCB.
 
 [**View Project Repository →**](https://github.com/Thimali05/LM35-ICL7107-Digital-Thermometer)
+
 ---
 
 ### Smart Traffic Junction Controller
