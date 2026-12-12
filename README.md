@@ -45,7 +45,8 @@ Timed traffic phases and pedestrian crossing control.
 <img src="assets/project-5-v8.svg" width="100%" alt="PRSG → PISO → Sequential logic">
 
 Pattern detection using shift registers and MOD-5 counters.
-[**View Project Repository →**]([https://github.com/Thimali05/STM32-Micromouse](https://github.com/Thimali05/Digital-Pattern-Generation-and-Detection))
+
+[**View Project Repository →**](https://github.com/Thimali05/Digital-Pattern-Generation-and-Detection)
 ---
 
 ### Multiprocessor Architecture Simulator
