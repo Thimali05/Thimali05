@@ -27,6 +27,7 @@ Closed-loop tilt correction; inverted-pendulum modelling in MATLAB / Simulink.
 <img src="assets/project-3-v8.svg" width="100%" alt="LM35 → ICL7107 → LED display">
 
 Analog temperature measurement and fabricated single-layer PCB.
+
 [**View Project Repository →**](https://github.com/Thimali05/LM35-ICL7107-Digital-Thermometer)
 ---
 
