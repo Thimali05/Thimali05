@@ -27,7 +27,7 @@ Closed-loop tilt correction; inverted-pendulum modelling in MATLAB / Simulink.
 <img src="assets/project-3-v8.svg" width="100%" alt="LM35 → ICL7107 → LED display">
 
 Analog temperature measurement and fabricated single-layer PCB.
-
+[**View Project Repository →**](https://github.com/Thimali05/LM35-ICL7107-Digital-Thermometer)
 ---
 
 ### Smart Traffic Junction Controller
@@ -43,7 +43,7 @@ Timed traffic phases and pedestrian crossing control.
 <img src="assets/project-5-v8.svg" width="100%" alt="PRSG → PISO → Sequential logic">
 
 Pattern detection using shift registers and MOD-5 counters.
-
+[**View Project Repository →**]([https://github.com/Thimali05/STM32-Micromouse](https://github.com/Thimali05/Digital-Pattern-Generation-and-Detection))
 ---
 
 ### Multiprocessor Architecture Simulator
